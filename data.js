@@ -2,7 +2,7 @@ var APP_DATA = {
   "scenes": [
     {
       "id": "0-entree-salon",
-      "name": "entree salon",
+      "name": "Entrée",
       "levels": [
         {
           "tileSize": 256,
@@ -26,7 +26,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -2.251212500005778,
         "pitch": 0.05509065361205856,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -64,7 +64,7 @@ var APP_DATA = {
     },
     {
       "id": "1-salon",
-      "name": "salon",
+      "name": "Salon – séjour",
       "levels": [
         {
           "tileSize": 256,
@@ -88,7 +88,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": 0.2895058309309064,
         "pitch": 0.1440259700717732,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -132,7 +132,7 @@ var APP_DATA = {
     },
     {
       "id": "2-terrasse",
-      "name": "terrasse",
+      "name": "Terrasse couverte",
       "levels": [
         {
           "tileSize": 256,
@@ -156,7 +156,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -1.4532921539200103,
         "pitch": 0.3259983983752317,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -164,13 +164,25 @@ var APP_DATA = {
           "pitch": 0.21264532395334612,
           "rotation": 0,
           "target": "1-salon"
+        },
+        {
+          "yaw": 0.3534291735288519,
+          "pitch": 0.4319689898685964,
+          "rotation": 0,
+          "target": "12-ext-entree"
+        },
+        {
+          "yaw": -1.7867808217291947,
+          "pitch": 0.4123340357836603,
+          "rotation": 0,
+          "target": "13-ext-terrasse"
         }
       ],
       "infoHotspots": []
     },
     {
       "id": "3-cuisine",
-      "name": "cuisine",
+      "name": "Cuisine",
       "levels": [
         {
           "tileSize": 256,
@@ -194,7 +206,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -2.146464801071472,
         "pitch": 0.2511657062264092,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -220,7 +232,7 @@ var APP_DATA = {
     },
     {
       "id": "4-couloir",
-      "name": "couloir",
+      "name": "Couloir",
       "levels": [
         {
           "tileSize": 256,
@@ -244,7 +256,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -1.5580703572537011,
         "pitch": 0.21750441329527526,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -276,13 +288,19 @@ var APP_DATA = {
           "pitch": 0.1715978452527036,
           "rotation": 0,
           "target": "10-chambre2"
+        },
+        {
+          "yaw": 1.8967365646048375,
+          "pitch": 0.6283185307179585,
+          "rotation": 0,
+          "target": "5-buanderie"
         }
       ],
       "infoHotspots": []
     },
     {
       "id": "5-buanderie",
-      "name": "buanderie",
+      "name": "Buanderie",
       "levels": [
         {
           "tileSize": 256,
@@ -306,7 +324,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -1.6918117149556657,
         "pitch": 0.08275681128903578,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -320,7 +338,7 @@ var APP_DATA = {
     },
     {
       "id": "6-chambre1",
-      "name": "chambre1",
+      "name": "Suite parentale",
       "levels": [
         {
           "tileSize": 256,
@@ -344,7 +362,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -0.0881548076044929,
         "pitch": 0.33191572203706343,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -370,7 +388,7 @@ var APP_DATA = {
     },
     {
       "id": "7-sdb1",
-      "name": "sdb1",
+      "name": "Salle d'eau de la suite",
       "levels": [
         {
           "tileSize": 256,
@@ -394,7 +412,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -2.0840835491360785,
         "pitch": 0.33234327180742973,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -408,7 +426,7 @@ var APP_DATA = {
     },
     {
       "id": "8-dressing1",
-      "name": "dressing1",
+      "name": "Dressing",
       "levels": [
         {
           "tileSize": 256,
@@ -432,7 +450,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": 1.5875145823346353,
         "pitch": 0.22106469957462593,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -446,7 +464,7 @@ var APP_DATA = {
     },
     {
       "id": "9-bureau",
-      "name": "bureau",
+      "name": "Bureau (chambre)",
       "levels": [
         {
           "tileSize": 256,
@@ -470,7 +488,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -1.1922248748672715,
         "pitch": 0.04763386926707547,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -490,7 +508,7 @@ var APP_DATA = {
     },
     {
       "id": "10-chambre2",
-      "name": "chambre2",
+      "name": "Chambre",
       "levels": [
         {
           "tileSize": 256,
@@ -514,7 +532,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -1.4170326671267723,
         "pitch": 0.14683735960718103,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -528,7 +546,7 @@ var APP_DATA = {
     },
     {
       "id": "11-sdb2",
-      "name": "sdb2",
+      "name": "Salle de bain",
       "levels": [
         {
           "tileSize": 256,
@@ -552,7 +570,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -1.8727257903233792,
         "pitch": 0.09030371177820307,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -566,7 +584,7 @@ var APP_DATA = {
     },
     {
       "id": "12-ext-entree",
-      "name": "ext entree",
+      "name": "Extérieur – entrée",
       "levels": [
         {
           "tileSize": 256,
@@ -590,7 +608,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -0.6244954197956147,
         "pitch": -0.015718800623004014,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -610,13 +628,25 @@ var APP_DATA = {
           "pitch": 0.02724986377566374,
           "rotation": 0,
           "target": "15-ext-arriere"
+        },
+        {
+          "yaw": 0.6479534848028949,
+          "pitch": 0.27488935718910695,
+          "rotation": 0,
+          "target": "13-ext-terrasse"
+        },
+        {
+          "yaw": -0.4319689898685964,
+          "pitch": 0.27488935718910695,
+          "rotation": 0,
+          "target": "2-terrasse"
         }
       ],
       "infoHotspots": []
     },
     {
       "id": "13-ext-terrasse",
-      "name": "ext terrasse",
+      "name": "Extérieur – cour",
       "levels": [
         {
           "tileSize": 256,
@@ -638,29 +668,35 @@ var APP_DATA = {
       ],
       "faceSize": 1944,
       "initialViewParameters": {
-        "yaw": -1.2037274676495144,
+        "yaw": 1.5,
         "pitch": 0.06380942877837015,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
           "yaw": 2.50910289945085,
           "pitch": 0.12505565614683434,
           "rotation": 0,
-          "target": "16-ext-cot2"
+          "target": "14-ext-cot1"
         },
         {
           "yaw": 0.42533477113238405,
           "pitch": 0.05073891271385733,
           "rotation": 0,
           "target": "12-ext-entree"
+        },
+        {
+          "yaw": 1.5315264186250244,
+          "pitch": 0.3534291735288519,
+          "rotation": 0,
+          "target": "2-terrasse"
         }
       ],
       "infoHotspots": []
     },
     {
       "id": "14-ext-cot1",
-      "name": "ext coté1",
+      "name": "Extérieur – côté",
       "levels": [
         {
           "tileSize": 256,
@@ -682,9 +718,9 @@ var APP_DATA = {
       ],
       "faceSize": 1944,
       "initialViewParameters": {
-        "yaw": 2.306857666541209,
+        "yaw": -2.0,
         "pitch": 0.024938814071322923,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -704,7 +740,7 @@ var APP_DATA = {
     },
     {
       "id": "15-ext-arriere",
-      "name": "ext arriere",
+      "name": "Extérieur – arrière",
       "levels": [
         {
           "tileSize": 256,
@@ -728,7 +764,7 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -1.9560626446500464,
         "pitch": 0.09012112357187618,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
@@ -754,7 +790,7 @@ var APP_DATA = {
     },
     {
       "id": "16-ext-cot2",
-      "name": "ext coté2",
+      "name": "Extérieur – angle arrière",
       "levels": [
         {
           "tileSize": 256,
@@ -778,14 +814,14 @@ var APP_DATA = {
       "initialViewParameters": {
         "yaw": -2.0114897431833754,
         "pitch": 0.016766720664534773,
-        "fov": 1.4628963779807613
+        "fov": 1.75
       },
       "linkHotspots": [
         {
           "yaw": -2.806742602991731,
           "pitch": 0.06754160446648427,
           "rotation": 0,
-          "target": "13-ext-terrasse"
+          "target": "14-ext-cot1"
         },
         {
           "yaw": -1.1834606089841557,
@@ -797,7 +833,7 @@ var APP_DATA = {
       "infoHotspots": []
     }
   ],
-  "name": "T4_113m2_Cournonteral",
+  "name": "Maison T4 – Cournonterral",
   "settings": {
     "mouseViewMode": "drag",
     "autorotateEnabled": false,
